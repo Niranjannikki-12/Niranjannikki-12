@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Dhadi Niranjan - Python Developer and AI/ML Enthusiast"/>
+</p>
 <h1 align="center">Dhadi Niranjan</h1>
 
 <p align="center">
